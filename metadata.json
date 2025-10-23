@@ -1,0 +1,5 @@
+{
+  "name": "AI Logo Generator",
+  "description": "A modern web application that leverages the Gemini API to generate unique and professional logos from text prompts.",
+  "requestFramePermissions": []
+}
